@@ -1,0 +1,30 @@
+<html>
+<head>
+    <title>Registerpage</title>
+</head>
+<body>
+   
+    <h1>Register Portal</h1>
+    <form action="/myapp/user_register_post/" method="post" enctype="multipart/form-data">
+    <label>Name</label>
+    <input type="text" id="name" name="name" required><br><br>
+    <label>Phoneno:</label>
+    <input type="tel" id="phoneno" name="phoneno" required><br><br>
+    <label>Email</label>
+    <input type="email" id="email" name="email" required><br><br>
+
+    <textarea class="form-control" id="address" name="address" rows="3">123, MG Road, Kochi</textarea><br><br>
+
+
+    <label>Picture</label>
+    <input type="file" id="pic" name="pic" required><br><br>
+    <label>Password</label>
+    <input type="password" id="password" name="password" required><br><br>
+    <label>Confirm Password</label>
+    <input type="password" id="confirm_password" name="confirm_password" required><br><br>
+    <button type="submit">Submit</button>
+    </form>
+    <a href="/myapp/login_get/">login</a>
+</body>
+
+</html>
